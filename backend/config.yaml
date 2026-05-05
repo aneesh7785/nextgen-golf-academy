@@ -1,0 +1,73 @@
+# Golf Swing Biomechanics App Configuration
+
+# Camera Configuration
+camera:
+  view: "face-on"              # Options: "face-on" or "down-the-line"
+  fps: 30                       # Video FPS (typically 30 or 60)
+
+# Golfer Configuration
+golfer:
+  handedness: "right"           # Options: "right" or "left"
+
+# Processing Parameters
+processing:
+  smoothing_window: 11          # Smoothing window size (must be odd: 7, 9, 11, 13, 15)
+  confidence_threshold: 0.5     # Minimum confidence for pose detection (0.0-1.0)
+  min_detection_confidence: 0.5 # MediaPipe detection confidence
+  min_tracking_confidence: 0.5  # MediaPipe tracking confidence
+  
+# Event Detection Parameters
+events:
+  detection_method: "rule-based"      # Options: "rule-based" (future: "ml")
+  impact_velocity_threshold: 0.8      # Fraction of max velocity for impact (0.7-0.9)
+  stability_frames: 10                # Frames to confirm stability for finish
+  top_detection_method: "hand_height" # Options: "hand_height", "shoulder_rotation"
+  
+# Biomechanics Metrics
+metrics:
+  calculate_xfactor: true
+  calculate_shoulder_rotation: true
+  calculate_hip_rotation: true
+  calculate_knee_flexion: true
+  calculate_spine_tilt: true
+  calculate_head_stability: true
+  
+# Output Settings
+output:
+  save_overlay_video: true
+  save_pose_csv: true
+  save_metrics_csv: true
+  save_json_report: true
+  video_codec: "mp4v"          # Options: "mp4v", "avc1", "XVID"
+  
+# Visualization
+visualization:
+  skeleton_thickness: 2
+  skeleton_color: [0, 255, 0]   # BGR: Green
+  event_marker_size: 10
+  event_colors:
+    address: [0, 255, 0]        # Green
+    top: [255, 0, 0]            # Blue
+    impact: [0, 0, 255]         # Red
+    finish: [0, 255, 255]       # Yellow
+  plot_dpi: 100
+  plot_style: "seaborn-v0_8"
+  
+# Coaching Feedback
+coaching:
+  enable_feedback: true
+  xfactor_optimal_min: 35.0     # Degrees
+  xfactor_optimal_max: 45.0     # Degrees
+  tempo_ratio_optimal_min: 2.5
+  tempo_ratio_optimal_max: 3.5
+  
+# Storage
+storage:
+  max_saved_swings: 50          # Maximum number of swings to keep
+  auto_cleanup: true            # Automatically delete old swings
+  
+# Advanced
+advanced:
+  enable_gpu: false             # Use GPU if available (experimental)
+  parallel_processing: false    # Process frames in parallel
+  debug_mode: false             # Save debug visualizations

@@ -1,0 +1,272 @@
+{
+  "video_id": "87ced44f",
+  "video_meta": {
+    "fps": 25.0,
+    "frame_count": 353,
+    "width": 2160,
+    "height": 4096,
+    "duration": 14.12
+  },
+  "ml_events": {
+    "Address": {
+      "frame": 124,
+      "confidence": 0.013629601337015629,
+      "event_idx": 0
+    },
+    "Toe-up": {
+      "frame": 150,
+      "confidence": 0.8395798802375793,
+      "event_idx": 1
+    },
+    "Mid-backswing": {
+      "frame": 158,
+      "confidence": 0.9391213059425354,
+      "event_idx": 2
+    },
+    "Top": {
+      "frame": 174,
+      "confidence": 0.44597625732421875,
+      "event_idx": 3
+    },
+    "Mid-downswing": {
+      "frame": 179,
+      "confidence": 0.8625367283821106,
+      "event_idx": 4
+    },
+    "Impact": {
+      "frame": 191,
+      "confidence": 0.21846510469913483,
+      "event_idx": 5
+    },
+    "Mid-follow-through": {
+      "frame": 199,
+      "confidence": 0.7839365601539612,
+      "event_idx": 6
+    },
+    "Finish": {
+      "frame": 277,
+      "confidence": 0.05597909539937973,
+      "event_idx": 7
+    }
+  },
+  "simple_events": {
+    "address": 124,
+    "top": 174,
+    "impact": 191,
+    "finish": 277
+  },
+  "tempo": {
+    "backswing_time": 2.0,
+    "downswing_time": 0.68,
+    "total_swing_time": 6.12,
+    "tempo_ratio": 2.94
+  },
+  "phase_metrics": {
+    "Address": {
+      "shoulder_rotation": 174.06269108874002,
+      "hip_rotation": 179.2236272657928,
+      "xfactor": 5.1609361770527755,
+      "lead_knee_flex": 176.15239467283718,
+      "trail_knee_flex": 179.09244074098282,
+      "spine_tilt": 1.0178958498930513,
+      "frame_idx": 124.0
+    },
+    "Toe-up": {
+      "shoulder_rotation": -157.12953761794589,
+      "hip_rotation": -171.26225049983998,
+      "xfactor": 14.132712881894093,
+      "lead_knee_flex": 178.27998567964679,
+      "trail_knee_flex": 174.7579937182573,
+      "spine_tilt": -5.080808457746883,
+      "frame_idx": 150.0
+    },
+    "Mid-backswing": {
+      "shoulder_rotation": -145.21383099432853,
+      "hip_rotation": -167.67521534596332,
+      "xfactor": 22.46138435163479,
+      "lead_knee_flex": 173.83009252523314,
+      "trail_knee_flex": 172.82865671179295,
+      "spine_tilt": -3.854560722989504,
+      "frame_idx": 158.0
+    },
+    "Top": {
+      "shoulder_rotation": -150.5173926798672,
+      "hip_rotation": -169.90251181023362,
+      "xfactor": 19.385119130366405,
+      "lead_knee_flex": 169.81838103838746,
+      "trail_knee_flex": 173.33478322697667,
+      "spine_tilt": -6.891881777417808,
+      "frame_idx": 174.0
+    },
+    "Mid-downswing": {
+      "shoulder_rotation": -158.28135764162747,
+      "hip_rotation": -172.20759595707113,
+      "xfactor": 13.926238315443669,
+      "lead_knee_flex": 179.58662704424867,
+      "trail_knee_flex": 165.94600541777447,
+      "spine_tilt": -8.849559515619745,
+      "frame_idx": 179.0
+    },
+    "Impact": {
+      "shoulder_rotation": 144.1461803597413,
+      "hip_rotation": 168.69044176748795,
+      "xfactor": 24.54426140774666,
+      "lead_knee_flex": 171.8782117762268,
+      "trail_knee_flex": 115.70750519483616,
+      "spine_tilt": -11.074352956927612,
+      "frame_idx": 191.0
+    },
+    "Mid-follow-through": {
+      "shoulder_rotation": 134.47908083297574,
+      "hip_rotation": 174.42928442690572,
+      "xfactor": 39.950203593929984,
+      "lead_knee_flex": 179.7518495944028,
+      "trail_knee_flex": 118.69503159963381,
+      "spine_tilt": -6.211715875506144,
+      "frame_idx": 199.0
+    },
+    "Finish": {
+      "shoulder_rotation": -26.0996878929185,
+      "hip_rotation": 165.3054725007475,
+      "xfactor": 191.405160393666,
+      "lead_knee_flex": 177.84298278985392,
+      "trail_knee_flex": 138.68911121865452,
+      "spine_tilt": -6.282474855236501,
+      "frame_idx": 277.0
+    }
+  },
+  "coaching": {
+    "role": "student",
+    "summary_metrics": {
+      "xfactor_at_top": 19.4,
+      "tempo_ratio": 2.94,
+      "hip_rotation_at_impact": 168.7
+    },
+    "feedback_by_phase": {
+      "Address": {
+        "frame": 124,
+        "confidence": 0.013629601337015629,
+        "metrics": [
+          {
+            "metric": "Lead Knee Flex",
+            "value": 176.2,
+            "optimal_range": "140\u2013165",
+            "status": "\u2b06\ufe0f",
+            "label": "Good knee flex at address"
+          },
+          {
+            "metric": "Trail Knee Flex",
+            "value": 179.1,
+            "optimal_range": "140\u2013165",
+            "status": "\u2b06\ufe0f",
+            "label": "Good knee flex at address"
+          },
+          {
+            "metric": "Spine Tilt",
+            "value": 1.0,
+            "optimal_range": "25\u201345",
+            "status": "\u2b07\ufe0f",
+            "label": "Correct spine tilt at address"
+          }
+        ]
+      },
+      "Top": {
+        "frame": 174,
+        "confidence": 0.44597625732421875,
+        "metrics": [
+          {
+            "metric": "Xfactor",
+            "value": 19.4,
+            "optimal_range": "35\u201350",
+            "status": "\u2b07\ufe0f",
+            "label": "Optimal X-factor at top"
+          },
+          {
+            "metric": "Lead Knee Flex",
+            "value": 169.8,
+            "optimal_range": "110\u2013145",
+            "status": "\u2b06\ufe0f",
+            "label": "Lead knee flexion at top"
+          },
+          {
+            "metric": "Spine Tilt",
+            "value": 6.9,
+            "optimal_range": "20\u201345",
+            "status": "\u2b07\ufe0f",
+            "label": "Spine tilt maintained"
+          }
+        ]
+      },
+      "Impact": {
+        "frame": 191,
+        "confidence": 0.21846510469913483,
+        "metrics": [
+          {
+            "metric": "Hip Rotation",
+            "value": 168.7,
+            "optimal_range": "35\u201360",
+            "status": "\u2b06\ufe0f",
+            "label": "Hip open to target at impact"
+          },
+          {
+            "metric": "Lead Knee Flex",
+            "value": 171.9,
+            "optimal_range": "150\u2013175",
+            "status": "\u2705",
+            "label": "Lead leg extension at impact"
+          },
+          {
+            "metric": "Spine Tilt",
+            "value": 11.1,
+            "optimal_range": "20\u201345",
+            "status": "\u2b07\ufe0f",
+            "label": "Spine tilt maintained through impact"
+          }
+        ]
+      },
+      "Finish": {
+        "frame": 277,
+        "confidence": 0.05597909539937973,
+        "metrics": [
+          {
+            "metric": "Hip Rotation",
+            "value": 165.3,
+            "optimal_range": "50\u201390",
+            "status": "\u2b06\ufe0f",
+            "label": "Full hip rotation to finish"
+          },
+          {
+            "metric": "Shoulder Rotation",
+            "value": 26.1,
+            "optimal_range": "60\u2013100",
+            "status": "\u2b07\ufe0f",
+            "label": "Full shoulder turn to finish"
+          }
+        ]
+      }
+    },
+    "coaching_messages": [],
+    "overall_issues": [
+      [
+        "X-Factor",
+        19.385119130366405,
+        35.0,
+        50.0,
+        "low"
+      ]
+    ],
+    "overall_strengths": [
+      [
+        "Tempo",
+        2.94
+      ],
+      [
+        "Hip Rotation at Impact",
+        168.69044176748795
+      ]
+    ],
+    "model_used": "GolfDB EventDetector (ML)"
+  },
+  "model_label": "GolfDB EventDetector (ML) \u2705",
+  "role": "student"
+}

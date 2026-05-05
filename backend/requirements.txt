@@ -1,0 +1,33 @@
+# Golf Swing AI Analyzer — Unified Requirements
+# Python 3.12
+
+# ── Web Framework ──────────────────────────────────────────────────────────
+fastapi==0.136.1
+uvicorn[standard]==0.46.0
+python-multipart==0.0.27
+
+# ── Computer Vision & Pose ─────────────────────────────────────────────────
+opencv-python==4.13.0.92
+mediapipe==0.10.35
+
+# ── ML / Deep Learning (GolfDB EventDetector) ─────────────────────────────
+torch==2.11.0
+torchvision==0.26.0
+
+# ── Data Processing ────────────────────────────────────────────────────────
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+
+# ── Visualization ──────────────────────────────────────────────────────────
+matplotlib==3.10.9
+seaborn==0.13.2
+
+# ── Utilities ──────────────────────────────────────────────────────────────
+pyyaml==6.0.3
+pillow==12.2.0
+tqdm==4.67.3
+
+# ── Development (optional) ────────────────────────────────────────────────
+# py -m pip install --user imageio-ffmpeg
+imageio-ffmpeg==0.6.0

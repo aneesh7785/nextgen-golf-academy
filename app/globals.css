@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-fairway: #1a3a2a;
+  --color-fairway-light: #2d6a4f;
+  --color-cream: #f8f5ee;
+  --color-gold: #c9a84c;
+  --color-green-accent: #4ade80;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-fairway);
+  }
+
+  ::selection {
+    background-color: #86efac;
+    color: var(--color-fairway);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-fairway text-cream px-6 py-3 rounded-full font-semibold 
+           text-sm tracking-wide transition-all duration-300 
+           hover:bg-fairway-light hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border-2 border-fairway text-fairway px-6 py-3 rounded-full font-semibold 
+           text-sm tracking-wide transition-all duration-300 
+           hover:bg-fairway hover:text-cream hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center gap-2 bg-gold text-white px-6 py-3 rounded-full font-semibold 
+           text-sm tracking-wide transition-all duration-300 
+           hover:brightness-110 hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .section-pad {
+    @apply px-4 sm:px-8 lg:px-16 py-20 lg:py-28;
+  }
+
+  .container-max {
+    @apply max-w-6xl mx-auto;
+  }
+
+  .tag {
+    @apply inline-block bg-green-100 text-green-800 text-xs font-semibold px-3 py-1 rounded-full tracking-wider uppercase;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl p-6 shadow-sm border border-green-100 transition-all duration-300 hover:shadow-md hover:-translate-y-1;
+  }
+
+  .form-input {
+    @apply w-full border border-green-200 rounded-xl px-4 py-3 bg-white text-fairway 
+           placeholder-green-300 focus:outline-none focus:ring-2 focus:ring-green-400 
+           focus:border-transparent transition-all duration-200 text-sm;
+  }
+
+  .form-label {
+    @apply block text-sm font-semibold text-fairway mb-1.5;
+  }
+}
+
+@layer utilities {
+  .animate-delay-100 { animation-delay: 100ms; }
+  .animate-delay-200 { animation-delay: 200ms; }
+  .animate-delay-300 { animation-delay: 300ms; }
+  .animate-delay-400 { animation-delay: 400ms; }
+  .animate-delay-500 { animation-delay: 500ms; }
+
+  .text-balance { text-wrap: balance; }
+
+  .grass-gradient {
+    background: linear-gradient(135deg, #0d2018 0%, #1a3a2a 50%, #2d6a4f 100%);
+  }
+
+  .cream-gradient {
+    background: linear-gradient(135deg, #f8f5ee 0%, #f0fdf4 100%);
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--color-cream); }
+::-webkit-scrollbar-thumb { background: #86efac; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #4ade80; }

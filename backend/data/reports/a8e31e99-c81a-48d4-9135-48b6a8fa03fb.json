@@ -1,0 +1,229 @@
+{
+  "video_id": "a8e31e99-c81a-48d4-9135-48b6a8fa03fb",
+  "timestamp": "2026-05-02T22:07:23.244660",
+  "video_metadata": {
+    "fps": 30.0,
+    "frame_count": 81,
+    "width": 1080,
+    "height": 1920,
+    "duration": 2.7
+  },
+  "configuration": {
+    "role": "coach",
+    "use_ml": true,
+    "smoothing_window": 5,
+    "handedness": "right",
+    "confidence_threshold": 0.5
+  },
+  "events": {
+    "frames": {
+      "address": 4,
+      "top": 27,
+      "impact": 36,
+      "finish": 50
+    },
+    "times": {
+      "address": 0.13333333333333333,
+      "top": 0.9,
+      "impact": 1.2,
+      "finish": 1.6666666666666667
+    }
+  },
+  "tempo": {
+    "backswing_time": 0.767,
+    "downswing_time": 0.3,
+    "total_swing_time": 1.533,
+    "tempo_ratio": 2.56
+  },
+  "metrics_at_events": {
+    "address": {
+      "shoulder_rotation": null,
+      "hip_rotation": null,
+      "xfactor": null,
+      "lead_knee_flex": null,
+      "trail_knee_flex": null,
+      "spine_tilt": null,
+      "frame_idx": 4.0
+    },
+    "top": {
+      "shoulder_rotation": null,
+      "hip_rotation": null,
+      "xfactor": null,
+      "lead_knee_flex": null,
+      "trail_knee_flex": null,
+      "spine_tilt": null,
+      "frame_idx": 27.0
+    },
+    "impact": {
+      "shoulder_rotation": null,
+      "hip_rotation": null,
+      "xfactor": null,
+      "lead_knee_flex": null,
+      "trail_knee_flex": null,
+      "spine_tilt": null,
+      "frame_idx": 36.0
+    },
+    "finish": {
+      "shoulder_rotation": 13.848579359367156,
+      "hip_rotation": 10.479894791978692,
+      "xfactor": 3.3686845673884633,
+      "lead_knee_flex": 175.03027088963304,
+      "trail_knee_flex": 172.73539878281355,
+      "spine_tilt": 18.05383999870743,
+      "frame_idx": 50.0
+    }
+  },
+  "summary": {
+    "xfactor_at_top": null,
+    "hip_rotation_at_impact": null,
+    "tempo_ratio": 2.56
+  },
+  "coaching": {
+    "role": "coach",
+    "summary_metrics": {
+      "xfactor_at_top": null,
+      "tempo_ratio": 2.56,
+      "hip_rotation_at_impact": null
+    },
+    "feedback_by_phase": {
+      "Address": {
+        "frame": 4,
+        "confidence": 0.01362959761172533,
+        "metrics": [
+          {
+            "metric": "Lead Knee Flex",
+            "value": null,
+            "optimal_range": "140\u2013165",
+            "status": "\u2b06\ufe0f",
+            "label": "Good knee flex at address"
+          },
+          {
+            "metric": "Trail Knee Flex",
+            "value": null,
+            "optimal_range": "140\u2013165",
+            "status": "\u2b06\ufe0f",
+            "label": "Good knee flex at address"
+          },
+          {
+            "metric": "Spine Tilt",
+            "value": null,
+            "optimal_range": "25\u201345",
+            "status": "\u2b06\ufe0f",
+            "label": "Correct spine tilt at address"
+          }
+        ]
+      },
+      "Top": {
+        "frame": 27,
+        "confidence": 0.6807090044021606,
+        "metrics": [
+          {
+            "metric": "Xfactor",
+            "value": null,
+            "optimal_range": "35\u201350",
+            "status": "\u2b06\ufe0f",
+            "label": "Optimal X-factor at top"
+          },
+          {
+            "metric": "Lead Knee Flex",
+            "value": null,
+            "optimal_range": "110\u2013145",
+            "status": "\u2b06\ufe0f",
+            "label": "Lead knee flexion at top"
+          },
+          {
+            "metric": "Spine Tilt",
+            "value": null,
+            "optimal_range": "20\u201345",
+            "status": "\u2b06\ufe0f",
+            "label": "Spine tilt maintained"
+          }
+        ]
+      },
+      "Impact": {
+        "frame": 36,
+        "confidence": 0.9276121258735657,
+        "metrics": [
+          {
+            "metric": "Hip Rotation",
+            "value": null,
+            "optimal_range": "35\u201360",
+            "status": "\u2b06\ufe0f",
+            "label": "Hip open to target at impact"
+          },
+          {
+            "metric": "Lead Knee Flex",
+            "value": null,
+            "optimal_range": "150\u2013175",
+            "status": "\u2b06\ufe0f",
+            "label": "Lead leg extension at impact"
+          },
+          {
+            "metric": "Spine Tilt",
+            "value": null,
+            "optimal_range": "20\u201345",
+            "status": "\u2b06\ufe0f",
+            "label": "Spine tilt maintained through impact"
+          }
+        ]
+      },
+      "Finish": {
+        "frame": 50,
+        "confidence": 0.3230910301208496,
+        "metrics": [
+          {
+            "metric": "Hip Rotation",
+            "value": 10.5,
+            "optimal_range": "50\u201390",
+            "status": "\u2b07\ufe0f",
+            "label": "Full hip rotation to finish"
+          },
+          {
+            "metric": "Shoulder Rotation",
+            "value": 13.8,
+            "optimal_range": "60\u2013100",
+            "status": "\u2b07\ufe0f",
+            "label": "Full shoulder turn to finish"
+          }
+        ]
+      }
+    },
+    "coaching_messages": [
+      {
+        "category": "General",
+        "severity": "info",
+        "message": "Coaching feedback is ready. Review the metrics and tips below.",
+        "tips": [
+          "Focus on consistency and technique."
+        ]
+      },
+      {
+        "category": "X-Factor",
+        "severity": "info",
+        "message": "\u2b06\ufe0f X-Factor: nandegrees (nandegrees above optimal range 35.0\u201350.0degrees)",
+        "tips": [
+          "Reduce shoulder turn to prevent lower back strain.",
+          "Keep your lower body stable and limit hip sway during the backswing."
+        ]
+      },
+      {
+        "category": "Tempo",
+        "severity": "success",
+        "message": "\u2705 Tempo: 2.6:1 ratio (optimal: 2.5\u20133.5:1 ratio)",
+        "tips": [
+          "Excellent tempo - maintain this for consistent performance."
+        ]
+      },
+      {
+        "category": "Hip Rotation at Impact",
+        "severity": "info",
+        "message": "\u2b06\ufe0f Hip Rotation at Impact: nandegrees (nandegrees above optimal range 35.0\u201355.0degrees)",
+        "tips": [
+          "Ensure your hips don't over-rotate, which can cause inconsistency.",
+          "Maintain balance and control through impact."
+        ]
+      }
+    ],
+    "model_used": "GolfDB EventDetector (ML)"
+  }
+}

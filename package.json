@@ -1,0 +1,37 @@
+{
+  "name": "aneesh-golf-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run backend:dev\" \"next dev\"",
+    "dev:frontend-only": "next dev",
+    "dev:backend-only": "cd backend && python -m uvicorn main:app --reload --host 127.0.0.1 --port 8001",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "backend:install": "cd backend && (python -m pip install -r requirements.txt || python -m pip install -r requirements.txt)",
+    "backend:start": "cd backend && python main.py",
+    "backend:dev": "cd backend && python -m uvicorn main:app --reload --host 127.0.0.1 --port 8001"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "framer-motion": "^11.1.9",
+    "lucide-react": "^0.383.0",
+    "next": "^16.2.4",
+    "react": "^18",
+    "react-dom": "^18",
+    "react-hook-form": "^7.51.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "autoprefixer": "^10.0.1",
+    "concurrently": "^8.2.2",
+    "eslint": "^10.3.0",
+    "eslint-config-next": "^16.2.4",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}
