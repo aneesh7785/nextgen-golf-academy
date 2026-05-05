@@ -33,3 +33,4 @@ next-env.d.ts
 .DS_Store
 Thumbs.db
 backend/data/
+backend/models/swingnet_1800.pth.tar
